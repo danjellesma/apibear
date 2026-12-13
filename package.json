@@ -3,14 +3,14 @@
   "version": "0.1.0",
   "description": "Turn any OpenAPI 3.x spec into MCP tools: a stdio MCP server CLI and an environment-agnostic parser library.",
   "license": "MIT",
-  "author": "API Bear <support@apibear.com>",
+  "author": "API Bear",
   "homepage": "https://apibear.com",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/apibear/apibear.git"
+    "url": "git+https://github.com/danjellesma/apibear.git"
   },
   "bugs": {
-    "url": "https://github.com/apibear/apibear/issues"
+    "url": "https://github.com/danjellesma/apibear/issues"
   },
   "publishConfig": {
     "access": "public"

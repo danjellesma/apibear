@@ -12,7 +12,7 @@ Turn any OpenAPI 3.0 or 3.1 specification into Model Context Protocol (MCP) tool
 [![npm version](https://img.shields.io/npm/v/apibear.svg)](https://www.npmjs.com/package/apibear)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Node >= 18.17](https://img.shields.io/badge/node-%3E%3D18.17-brightgreen.svg)](https://nodejs.org)
-[![CI](https://github.com/apibear/apibear/actions/workflows/ci.yml/badge.svg)](https://github.com/apibear/apibear/actions/workflows/ci.yml)
+[![CI](https://github.com/danjellesma/apibear/actions/workflows/ci.yml/badge.svg)](https://github.com/danjellesma/apibear/actions/workflows/ci.yml)
 
 `apibear` inspects an OpenAPI document (JSON or YAML, local file or URL), generates clean MCP tool definitions with typed input schemas, and serves those tools over standard I/O. When an AI assistant invokes a tool, `apibear` executes the corresponding HTTP request against the upstream API with your authentication headers.
 
@@ -273,7 +273,7 @@ const { tools } = parseOpenApiToTools(spec, {
 ## Development
 
 ```bash
-git clone https://github.com/apibear/apibear.git
+git clone https://github.com/danjellesma/apibear.git
 cd apibear
 npm install
 npm test            # builds dist/ and runs the full suite (Node 22+ for tooling)
@@ -298,9 +298,11 @@ Layout: `src/core/` is the environment-agnostic parser (the library entry, `src/
 
 ---
 
-## Issues & Security
+## Getting Help
 
-Bugs and feature requests: [GitHub issues](https://github.com/apibear/apibear/issues). Please report vulnerabilities privately; see [SECURITY.md](SECURITY.md).
+This is a free project maintained in spare time, so replies may take a while. Never paste API keys or tokens into an issue.
+
+Bugs and feature requests: [GitHub issues](https://github.com/danjellesma/apibear/issues). Please report vulnerabilities privately; see [SECURITY.md](SECURITY.md).
 
 ---
 

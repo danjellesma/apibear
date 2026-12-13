@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- The repository moved to https://github.com/danjellesma/apibear. Support is through GitHub issues.
+
 ## 0.1.0
 
 First public release.
