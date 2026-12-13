@@ -4,7 +4,7 @@
 
 ## Reporting a vulnerability
 
-Please **do not** open a public issue. Instead, use GitHub's private reporting: **Security → Report a vulnerability** on https://github.com/apibear/apibear, or email support@apibear.com.
+Please **do not** open a public issue. Instead, use GitHub's private reporting: **Security → Report a vulnerability** on https://github.com/danjellesma/apibear.
 
 Include the version (`apibear --version`), steps to reproduce, and impact. We aim to acknowledge reports within 3 business days.
 
